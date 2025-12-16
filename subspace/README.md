@@ -7,6 +7,8 @@ It does NOT automate LinkedIn in production, does NOT bypass security systems, a
 Automating LinkedIn violates LinkedIn’s Terms of Service.
 This repository demonstrates automation engineering concepts, anti-bot awareness, and clean Go architecture in a safe, controlled manner.
 
+Demo Video : https://drive.google.com/file/d/15TDvXfGI7kDvuUALd_G0rBIcF_V6L3Cr/view?usp=drive_link
+
 📌 Project Overview
 
 This project is a technical proof-of-concept demonstrating how browser automation tools can be designed to simulate human-like behavior, manage sessions, enforce rate limits, and detect security challenges — without abusing real platforms.
@@ -229,3 +231,4 @@ Not intended for commercial or production deployment.
 This repository is a technical demonstration, not a LinkedIn bot.
 
 “Good automation engineers know how systems work — great ones know when to stop.”
+
